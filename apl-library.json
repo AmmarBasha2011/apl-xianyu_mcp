@@ -1,0 +1,20 @@
+{
+  "name": "xianyu_mcp",
+  "package": "xianyu-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة xianyu_mcp للغة APL",
+  "description": "مكتبة xianyu_mcp للغة APL. كلمات عربية للغة APL تلف حزمة xianyu_mcp.",
+  "entry": "xianyu_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xianyu-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xianyu_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xianyu_mcp"
+}
