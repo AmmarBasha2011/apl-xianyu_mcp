@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xianyu_mcp للغة APL
 
 مكتبة xianyu_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xianyu_mcp`.
